@@ -47,15 +47,6 @@ sunnyridge-chatbot/
 2. npm install
 3. npm run dev
 
-## How to Clone
-
-git clone https://github.com/YOUR_USERNAME/sunnyridge-chatbot.git
-cd sunnyridge-chatbot
-
-Then follow the Backend Setup and Frontend Setup steps above.
-You will need to create your own .env file with your own API keys.
-The .env file is intentionally not included in this repository.
-
 ## Notes
 - The .env file is NOT included — create it manually with your own API keys
 - sunnyridge.db is created automatically on first server start
