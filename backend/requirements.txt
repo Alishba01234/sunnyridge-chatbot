@@ -1,0 +1,51 @@
+# fastapi
+# uvicorn
+# python-multipart
+openai
+# pypdf
+# langchain
+# python-dotenv
+# langchain-text-splitters
+# pinecone
+# python-docx
+# requests
+# openai-agents
+# sentence-transformers
+
+# Core
+pinecone>=3.2.0
+# Core
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# OpenAI Agents SDK (new Responses API)
+openai-agents>=0.0.9
+
+# Gemini (new SDK — google-generativeai is deprecated)
+google-genai>=0.8.0
+
+# Embeddings (local, no API rate limits)
+sentence-transformers>=3.0.0
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Web search (Tavily — AI-optimized, reliable)
+tavily-python>=0.3.0
+
+# Google Maps (optional — add back when you have an API key)
+# googlemaps>=4.10.0
+
+# Async support
+httpx>=0.27.0
+reportlab
+youtube-transcript-api
+
+bcrypt==4.0.1
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+pydantic[email]
